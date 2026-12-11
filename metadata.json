@@ -1,0 +1,6 @@
+{
+  "name": "ChromaRig — VRChat Avatar Studio",
+  "description": "Interactive 3D VRChat avatar creator, rig inspector, expression tester, and GLB exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
